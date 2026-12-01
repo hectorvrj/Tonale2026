@@ -1,0 +1,4 @@
+If you want to use NRSur, you need to specify the path to this folder, e.g.
+
+import os
+os.environ["LAL_DATA_PATH"] = "/path_to_here"
